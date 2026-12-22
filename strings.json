@@ -1,0 +1,178 @@
+{
+    "tytul": "Z jakiego gatunku pochodzisz?",
+    "zajecie": {
+        "pytanie": "Co najbardziej lubisz robić?",
+        "bieganie": "Biegać",
+        "jedzenie": "Jeść",
+        "plywanie": "Pływać",
+        "spanie": "Spać",
+        "pary": "Dobierać się w pary",
+        "nie-rozumiem": "Nie rozumiem tego schematu"
+    },
+    "tempo-biegu": {
+        "pytanie": "Jak szybko biegasz?",
+        "szybko": "Całkiem szybko",
+        "lot": "Tak szybko, że aż latam",
+        "spacer": "Żartuję, ja tylko chodzę"
+    },
+    "w-budynku": {
+        "pytanie": "Biegasz głównie w pomieszczeniach?",
+        "tak": "Tak",
+        "nie": "Nie"
+    },
+    "mieszkanie": {
+        "pytanie": "Mieszkasz na swoim czy wynajmujesz?",
+        "oznaczam-teren": "Jak coś obsikam, to jest moje, prawda?",
+        "miedzy-pietrami": "Na razie mieszkam między piętrami"
+    },
+    "piosenka": {
+        "pytanie": "Co leci na Twoim iPodzie?",
+        "kentucky": "My Old Kentucky Home",
+        "hakuna-matata": "Hakuna Matata"
+    },
+    "lata-doslownie": {
+        "pytanie": "Dosłownie latasz?",
+        "tak": "Tak",
+        "nie": "Nie"
+    },
+    "rodzaj-lotu": {
+        "pytanie": "To w jakim sensie latasz?",
+        "we-snie": "We śnie",
+        "w-przenosni": "W przenośni"
+    },
+    "szybki-krok": {
+        "pytanie": "Chodzisz chociaż szybkim krokiem?",
+        "tak": "Tak",
+        "nie": "Nie"
+    },
+    "sylwetka": {
+        "pytanie": "Jak się trzymasz podczas chodzenia?",
+        "prosta": "Prosto jak struna",
+        "quasimodo": "Jak Quasimodo"
+    },
+    "dieta": {
+        "pytanie": "Co najchętniej jesz?",
+        "bez-miesa": "Wszystko oprócz mięsa",
+        "wszystko": "Nie wybrzydzam",
+        "z-krwia": "Coś, co ma w sobie krew"
+    },
+    "hipis": {
+        "pytanie": "Jesteś hipisem?",
+        "tak": "Tak",
+        "nie": "Nie"
+    },
+    "zarost": {
+        "pytanie": "Nosisz brodę?",
+        "cale-cialo": "Tak, na całym ciele",
+        "tatuaze": "Wolę tatuaże"
+    },
+    "glos": {
+        "pytanie": "Za czym głosujesz?",
+        "podziemie": "Za ruchem podziemnym",
+        "bron": "Za dostępem do broni"
+    },
+    "wejdzie-na-drzewo": {
+        "pytanie": "Wejdziesz na drzewo po jedzenie?",
+        "tak": "Tak",
+        "nie": "Nie"
+    },
+    "tempo-wspinaczki": {
+        "pytanie": "Jak szybko się tam wdrapiesz?",
+        "szybciej": "Szybciej, niż myślisz",
+        "wolniej": "Wolniej, niż myślisz"
+    },
+    "powod-lenistwa": {
+        "pytanie": "Skąd to lenistwo?",
+        "dlugi-sen": "Potrzebuję dziewięciu miesięcy snu dla urody",
+        "smietniki": "Do śmietników łatwiej się dostać"
+    },
+    "zabija-zdobycz": {
+        "pytanie": "Czy zabijasz swoją zdobycz?",
+        "tak": "Tak",
+        "nie": "Nie"
+    },
+    "czas-polowania": {
+        "pytanie": "Ile czasu Ci to zajmuje?",
+        "sekundy": "Kilka sekund",
+        "godziny": "Całe godziny",
+        "na-pozniej": "Związuję zdobycz i zostawiam na później"
+    },
+    "powod-braku-polowania": {
+        "pytanie": "Dlaczego nie zabijasz zdobyczy?",
+        "ktos-inny": "Ktoś inny robi to za mnie",
+        "krwisty-stek": "Lubię naprawdę krwiste steki"
+    },
+    "miejsce-plywania": {
+        "pytanie": "Gdzie najchętniej pływasz?",
+        "piasek": "W piasku",
+        "plycizny": "Na płyciznach",
+        "morze": "Na pełnym morzu",
+        "glebiny": "W samych głębinach oceanu"
+    },
+    "plycizna": {
+        "pytanie": "Które płycizny wybierasz?",
+        "kaluze": "Kałuże na chodniku",
+        "stawy-i-jeziora": "Stawy i jeziora",
+        "rzeki-i-strumienie": "Rzeki i strumienie"
+    },
+    "frytki": {
+        "pytanie": "Jadasz frytki?",
+        "tak-i-precle": "Tak, i precle też",
+        "nie": "Nie"
+    },
+    "plywalnosc": {
+        "pytanie": "Jak sobie radzisz z utrzymaniem się na wodzie?",
+        "tone": "Tonę jak kamień",
+        "unosze-sie": "Nawet na siłę nie dam rady zatonąć"
+    },
+    "styl-plywania": {
+        "pytanie": "Pływasz rekreacyjnie?",
+        "zabawa": "Tak, lubię się powygłupiać",
+        "intensywnie": "Raczej daję z siebie wszystko"
+    },
+    "samotnie": {
+        "pytanie": "Pływasz w pojedynkę?",
+        "tak": "Tak",
+        "nie": "Nie"
+    },
+    "powod-samotnosci": {
+        "pytanie": "Dlaczego pływasz bez towarzystwa?",
+        "zlosliwosc": "Bo dokuczam innym",
+        "niewidzialnosc": "Bo nikt mnie nie zauważa"
+    },
+    "towarzystwo": {
+        "pytanie": "Z kim pływasz?",
+        "druga-polowka": "Z moją drugą połówką",
+        "znajomi": "Ze wszystkimi 15 000 znajomych z Facebooka"
+    },
+    "straszny-wyglad": {
+        "pytanie": "Wyglądasz strasznie?",
+        "tak": "Tak",
+        "nie": "Nie... czyli też tak"
+    },
+    "przewaga": {
+        "pytanie": "Czego masz więcej?",
+        "zeby": "Zębów",
+        "odnoza": "Odnóży"
+    },
+    "nocna-zmiana": {
+        "pytanie": "Lubisz spać, bo pracujesz na nocną zmianę?",
+        "tak": "Tak",
+        "nie": "Nie"
+    },
+    "przytulny": {
+        "pytanie": "Kto uważa, że miło się do Ciebie przytulić?",
+        "tylko-mama": "Tylko moja mama",
+        "inni": "Ktoś poza moją mamą też"
+    },
+    "krotka-znajomosc": {
+        "pytanie": "Jedna randka i do widzenia?",
+        "tak": "Tak",
+        "nie": "Nie"
+    },
+    "tata-w-domu": {
+        "pytanie": "Jesteś tatą, który zostaje w domu z dziećmi?",
+        "tak": "Tak",
+        "nie": "Nie"
+    }
+}
