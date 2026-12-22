@@ -9,7 +9,7 @@
 
 ### Windows - zbudowana paczka
 
-W archiwum załączony jest gotowy plik `Ewolucja.exe` dla Windowsa, możliwy do uruchomienia bez instalacji Pythona.
+Gotowy plik `Ewolucja.exe` dla Windowsa można pobrać z ostatniego [release](https://github.com/suseldev/clips-evolution/releases/latest/download/Ewolucja.exe). Jest on możliwy do uruchomienia bez instalacji Pythona.
 Plik wykonywalny został zbudowany z wykorzystaniem Pythona 3.14.2, CLIPS 6.4.2 i Tcl/Tk 8.6.15.
 
 ### Uruchomienie ze źródeł
